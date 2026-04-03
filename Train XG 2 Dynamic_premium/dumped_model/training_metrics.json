@@ -1,0 +1,29 @@
+{
+  "train": {
+    "mae": 0.0802,
+    "rmse": 0.1221,
+    "r2": 0.999985,
+    "mape_pct": 0.0739
+  },
+  "test": {
+    "mae": 0.0954,
+    "rmse": 0.2009,
+    "r2": 0.999959,
+    "mape_pct": 0.086
+  },
+  "cv_mae_mean": 0.0929,
+  "cv_mae_std": 0.0033,
+  "best_iteration": 188,
+  "feature_importance": {
+    "zone_penalty_inr": 0.449983,
+    "zone_penalty_x_dpdt": 0.246085,
+    "zone_category": 0.2265,
+    "subtotal_inr": 0.036857,
+    "dpdt_penalty_factor": 0.027488,
+    "dpdt_pct": 0.012988,
+    "predictive_environmental_risk": 5.9e-05,
+    "combined_predictive_risk": 2.9e-05,
+    "historical_zone_risk_score": 5e-06,
+    "predictive_sociopolitical_risk": 5e-06
+  }
+}

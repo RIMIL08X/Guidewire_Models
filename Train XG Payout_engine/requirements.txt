@@ -1,0 +1,7 @@
+# Aegesis Payout Engine v2 — Eligibility Classifier Dependencies
+# pip install -r requirements.txt
+
+scikit-learn>=1.4.0
+numpy>=1.26.0
+pandas>=2.2.0
+joblib>=1.3.0
